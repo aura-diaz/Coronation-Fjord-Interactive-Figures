@@ -7,16 +7,16 @@ The datasets are hosted in the [Canadian Watershed Information Network (CanWIN)]
 *Click any preview images below to open the interactive Plotly figures.*
 
 ### 1. RBR Time Series
-[![RBR Time Series Preview](figures/fig_RBR_timeseries.png)](https://github.com/aura-diaz/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_RBR_timeseries.html)
+[![RBR Time Series Preview](figures/fig_RBR_timeseries.png)](https://aura-diaz.github.io/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_RBR_timeseries.html)
 
 Sample time series of salinity and temperature at different depths collected at mooring location M1.
 
 ### 2. PAR Time Series
-[![PAR Time Series Preview](figures/fig_PAR_timeseries.png)](https://github.com/aura-diaz/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_PAR_timeseries.html)
+[![PAR Time Series Preview](figures/fig_PAR_timeseries.png)](https://aura-diaz.github.io/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_PAR_timeseries.html)
 
 Sample time series of photosynthetically active radiation (PAR) collected near the surface at mooring locations M1 and M2.
 
 ### 3. Point Current Velocities
-[![Point Current Velocities Preview](figures/fig_point_current_velocity_components.png)](https://github.com/aura-diaz/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_point_current_velocity_components.html)
+[![Point Current Velocities Preview](figures/fig_point_current_velocity_components.png)](https://aura-diaz.github.io/Coronation-Fjord-Interactive-Figures/edit/main/figures/fig_point_current_velocity_components.html)
 
 Sample time series of eastward and northward current velocity components recorded near the bottom at mooring locations M1 and M2.
