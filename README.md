@@ -1,7 +1,7 @@
 # Coronation Fjord Interactive Figures
-This repository hosts interactive Plotly figures created for the project [Coronation Fjord Ocean and Light Observations from Ice Cover to Open Water](https://canwin-datahub.ad.umanitoba.ca/data/project/coronation-fjord-observations). The interactive figures are examples of the data collected. 
+This repository hosts interactive Plotly figures created for the project [Coronation Fjord Ocean and Light Observations from Ice Cover to Open Water](https://canwin-datahub.ad.umanitoba.ca/data/project/coronation-fjord-observations). The interactive figures are examples of the data collected in 2025 and 2026.
 
-The datasets are hosted in the [Canadian Watershed Information Network (CanWIN)](https://canwin-datahub.ad.umanitoba.ca/data/project/coronation-fjord-observations) under **Related Collections and Datasets**.
+The datasets are available on the [project page in the Canadian Watershed Information Network (CanWIN)](https://canwin-datahub.ad.umanitoba.ca/data/project/coronation-fjord-observations) under **Related Collections and Datasets**.
 
 ## Sample figures
 *Click any preview images below to open the interactive Plotly figures.*
